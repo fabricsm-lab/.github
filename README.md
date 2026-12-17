@@ -16,8 +16,6 @@ this possible, once, for every platform.
   deployment.
 - **One framework, every platform**: the same model and contract on ServiceNow and on BMC
   Helix, so an integration built for one works the same way on the other.
-- **No MID Server**: a single, light component in the client network carries every message,
-  outbound and inbound, asynchronous (queued, retried, always closed) and synchronous.
 - **Ready-made integrations**: pre-built connectors and message templates instead of starting
   every project from zero.
 
