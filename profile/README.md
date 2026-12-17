@@ -1,4 +1,4 @@
-<p align="center"><img src="../FabricSM-Lab-Logo.png" alt="FabricSM Lab logo" width="160"></p>
+<p align="center"><img src="FabricSM-Lab-Logo.png" alt="FabricSM Lab logo" width="160"></p>
 
 <h1 align="center">FabricSM Lab</h1>
 
