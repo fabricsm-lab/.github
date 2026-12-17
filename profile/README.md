@@ -52,7 +52,7 @@ Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and
 - **Sensors on the sites**: MQTT and SNMP alarms (for example air conditioning in telecom
   shelters) turned into incidents or field service work orders before they become outages,
   with the sites and their sensors managed in ServiceNow:
-  [SENSE](https://github.com/fabricsm-lab/SENSE).
+  [SENS](https://github.com/fabricsm-lab/SENS).
 - **Same experience on ServiceNow and Helix**: the same features, screens and templates on
   both platforms.
 - **Quality by default**: every connector tested end to end, demo data with real tests for
@@ -111,5 +111,4 @@ Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and
   test records removed.
 - **Security**: never commit secrets, passwords, tokens, keystores or master keys; secret
   values never appear in logs, messages, exports or exceptions; credentials of development
-  instances stay on your machine; test data on shared instances is prefixed `[TEST Pontis]`
-  and removed at the end.
+  instances stay on your machine.
