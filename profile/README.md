@@ -30,7 +30,7 @@ this possible, once, for every platform.
 | [CIF4SNOW](https://github.com/fabricsm-lab/CIF4SNOW) | CIF – Common Integration Framework on ServiceNow: interface profiles, messages, mappings, monitoring workspace |
 | [CIF4HELIX](https://github.com/fabricsm-lab/CIF4HELIX) | CIF on BMC Helix (Innovation Studio): the same model and contract, with its own console |
 | [SNAP](https://github.com/fabricsm-lab/SNAP) | ServiceNow Autoprovisioning Portal: self-service datacenter infrastructure with FinOps (concept) |
-| [SENSE](https://github.com/fabricsm-lab/SENSE) | Sensor Events for ServiceNow: site sensors turned into incidents and field service work orders (concept) |
+| [SENS](https://github.com/fabricsm-lab/SENS) | Sensor Events for ServiceNow: site sensors turned into incidents and field service work orders (concept) |
 
 Connectors available today: HTTP (REST and SOAP), TM Forum Open APIs, GraphQL, OData,
 Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and Kafka.
