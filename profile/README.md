@@ -1,8 +1,7 @@
-<p align="center"><img src="FabricSM-Lab-Logo.png" alt="FabricSM Lab logo" width="160"></p>
+<p align="center"><img src="../FabricSM-Lab-Logo.png" alt="FabricSM Lab logo" width="160"></p>
 
 <h1 align="center">FabricSM Lab</h1>
 
-## Our mission
 
 Make Service Management platforms talk to everything around them, simply and safely.
 
