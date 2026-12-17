@@ -3,12 +3,13 @@
 <h1 align="center">FabricSM Lab</h1>
 
 
-Make Service Management platforms talk to everything around them, simply and safely.
+Make **Service Management** platforms talk to everything around them, simply and safely!
 
-Every integration of ServiceNow or BMC Helix with the systems of a client should be
+Every integration of **ServiceNow** or **BMC Helix** with the systems of a client should be
 configured, not coded; it should run inside the network of the client, keep its secrets there,
-and never lose a message. We build the framework, the connectors and the templates that make
+and never lose a message. We build this framework, the connectors and the templates that make
 this possible, once, for every platform.
+
 
 ## What we do
 
@@ -17,10 +18,9 @@ this possible, once, for every platform.
   deployment.
 - **One framework, every platform**: the same model and contract on ServiceNow and on BMC
   Helix, so an integration built for one works the same way on the other.
-- **No MID Server**: a single, light component in the client network carries every message,
-  outbound and inbound, asynchronous (queued, retried, always closed) and synchronous.
 - **Ready-made integrations**: pre-built connectors and message templates instead of starting
   every project from zero.
+
 
 ## Our projects
 
@@ -35,6 +35,7 @@ this possible, once, for every platform.
 Connectors available today: HTTP (REST and SOAP), TM Forum Open APIs, GraphQL, OData,
 Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and Kafka.
 
+
 ## Our ambitions
 
 - **Every TM Forum Open API, both ways**: ready-made templates, outbound and inbound, for the
@@ -43,7 +44,7 @@ Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and
   to Helix, over TMF621, delivered as a template.
 - **The datacenter as a service**: virtual machines on VMware vSphere, Hyper-V, OpenStack, KVM
   and VirtualBox; Kubernetes with Helm; Docker with Compose; Ansible and Terraform;
-  PowerShell; with the cost of every resource for FinOps. Offered to the teams as a
+  PowerShell; with the cost of every resource for **FinOps**. Offered to the teams as a
   self-service portal in ServiceNow: [SNAP](https://github.com/fabricsm-lab/SNAP).
 - **AIOps that helps the platform**: events from Nagios, Zabbix and Netcool deduplicated,
   enriched and correlated for the Event Management of the platform, aware of Change
@@ -56,6 +57,7 @@ Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and
   both platforms.
 - **Quality by default**: every connector tested end to end, demo data with real tests for
   each one, and automated installation tests on a clean node.
+
 
 ## Contributing
 
