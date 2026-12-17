@@ -79,7 +79,7 @@ Salesforce, Jenkins, ServiceNow, BMC Helix, JDBC, SFTP, mail, SSH, LDAP, JMS and
 | CIF4SNOW | [README](https://github.com/fabricsm-lab/CIF4SNOW#readme) · [CONTRIBUTING](https://github.com/fabricsm-lab/CIF4SNOW/blob/main/CONTRIBUTING.md) |
 | CIF4HELIX | [README](https://github.com/fabricsm-lab/CIF4HELIX#readme) · [CONTRIBUTING](https://github.com/fabricsm-lab/CIF4HELIX/blob/main/CONTRIBUTING.md) |
 | SNAP | [README](https://github.com/fabricsm-lab/SNAP#readme) (concept; contributing rules when the development starts) |
-| SENSE | [README](https://github.com/fabricsm-lab/SENSE#readme) (concept; contributing rules when the development starts) |
+| SENS | [README](https://github.com/fabricsm-lab/SENS#readme) (concept; contributing rules when the development starts) |
 
 ### How work is planned
 
